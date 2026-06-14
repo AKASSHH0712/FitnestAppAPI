@@ -1,0 +1,7 @@
+<Solution>
+  <Project Path="BLL/BLL.csproj" Id="e0a7cb63-d250-4bdc-88c8-55391dcfb012" />
+  <Project Path="DAL/DAL.csproj" Id="cbc875bd-ac85-452d-9cf6-2a90390a11d9" />
+  <Project Path="DTOs/DTOs.csproj" Id="2b6f82e2-262c-4569-8e24-31d8ec2dab4a" />
+  <Project Path="FitnestAPI/FitnestAPI.csproj" />
+  <Project Path="General/General.csproj" Id="cff4be83-7948-4dd7-8635-e0cd4b7ed69f" />
+</Solution>

@@ -1,0 +1,6 @@
+@FitnestAPI_HostAddress = http://localhost:5100
+
+GET {{FitnestAPI_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
